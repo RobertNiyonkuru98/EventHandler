@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Event - EventHandler</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+    <nav>
+        <div class="nav-container">
+            <h2 class="logo">EventHandler</h2>
+            <ul class="nav-links">
+                <li class="nav-link"><a href="/home">Home</a></li>
+                <li class="nav-link"><a href="/bookings">My Bookings</a></li>
+                <li class="nav-link">
+                    <form action="/logout" method="POST">
+                        <button type="submit" class="btn-outline">Logout</button>
+                    </form>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    </header>
+    <main class="container">
+        <section>
+            <h1>Create a New Event</h1>
+
+            <form action="/event/create" class="createEvent" method="POST">
+                <label for="title">Event Title</label>
+                <input type="text" name="title" id="title">
+
+            <label for="description">Description</label>
+            <input type="text" name="description" id="description">
+
+            <label for="date">Date</label>
+            <input type="date" name="date" id="date">
+
+            <label for="location">Location</label>
+            <input type="text" name="location" id="location">
+
+            <label for="isOnline">Is Online</label>
+            <input type="checkbox" name="isOnline" id="isOnline">
+
+            <label for="category">Category</label>
+            <input type="text" name="category" id="category">
+
+            <label for="activity">Activity</label>
+            <input type="text" name="activity" id="activity">
+
+            <label for="imageUrl">Image URL</label>
+            <input type="text" name="imageUrl" id="imageUrl">
+
+            <label for="organizer">Organizer</label>
+            <input type="text" name="organizer" id="organizer">
+
+            <label for="registrationUrl">Registration URL</label>
+            <input type="text" name="registrationUrl" id="registrationUrl">
+
+            <label for="minParticipants">Minimum Participants</label>
+            <input type="number" name="minParticipants" id="minParticipants">
+
+            <label for="maxParticipants">Maximum Participants</label>
+            <input type="number" name="maxParticipants" id="maxParticipants">
+
+            <label for="slots">Slots</label>
+            <input type="number" name="slots" id="slots">
+
+            <label for="tickets">Tickets</label>
+            <select name="ticketName" id="ticketName">
+                <option value="">Select Ticket Type</option>
+                <option value="Free">Free Entry</option>
+                <option value="Standard">Standard (10,000 RWF)</option>
+                <option value="VIP">VIP (25,000 RWF)</option>
+                <option value="Gold">Gold (50,000 RWF)</option>
+            </select>
+
+            <label for="attendees">Attendees</label>
+            <input type="text" name="attendees" id="attendees">
+
+            <label for="comments">Comments</label>
+            <input type="text" name="comments" id="comments">
+            <button type="submit">Create Event</button>
+            </form>
+        </section>
+    </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 EventHandler. Powered by Robert Niyonkuru. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
